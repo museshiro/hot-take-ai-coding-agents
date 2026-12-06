@@ -1,0 +1,9 @@
+Candidate A (submitted — also in entry.txt and main.ts)
+Your agent never writes bugs; it builds exactly what you wrote down, and every gap in your spec ships as a feature at machine speed.
+Characters: 132
+Novelty: 4/5 — premise fresh as a one-liner (spec gaps ship as features at machine speed); mechanism (the agent executes the written spec literally, gaps included) is a known engineering observation, executed here as a tight single sentence. Exact-phrase web check for "every gap in your spec ships as a feature" returned no matching line. Differs in premise and mechanism from every line in ~/workspace/makefun/submitted-lines.md (no ledger line is about specs being executed literally).
+
+Candidate B (alternate)
+A coding agent is a junior who never sleeps, never remembers your last correction, and types ten times faster than you can read.
+Characters: 128
+Novelty: 4/5 — premise fresh as a one-liner (agent amnesia plus read-speed asymmetry in one sentence); mechanism (re-teaching the same correction every session) is a known observation about stateless agents, combined here with the speed mismatch. Exact-phrase web check for the distinctive wording returned no matching line. Differs in premise and mechanism from candidate A (A is about the spec; B is about the agent's memory) and from every line in the ledger.
