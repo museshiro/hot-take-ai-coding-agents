@@ -1,0 +1,1 @@
+Your agent never writes bugs; it builds exactly what you wrote down, and every gap in your spec ships as a feature at machine speed.
